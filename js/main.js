@@ -1,0 +1,1 @@
+displayRecipe(getRandomRecipe());

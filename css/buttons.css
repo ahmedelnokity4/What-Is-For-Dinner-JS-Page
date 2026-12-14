@@ -1,0 +1,27 @@
+.bottom-bar {
+  border-top: 1px solid #e5e7eb;
+  margin-top: 32px;
+  padding-top: 24px;
+}
+
+.try-btn {
+  border: none;
+  border-radius: 12px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(to right, #f97316, #ef4444);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.15s;
+}
+
+.try-btn i {
+  margin-right: 4px;
+}
+
+.try-btn:hover {
+  background: linear-gradient(to right, #ea580c, #dc2626);
+  transform: scale(1.05);
+  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
+}

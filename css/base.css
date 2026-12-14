@@ -1,0 +1,17 @@
+body {
+  min-height: 100vh;
+
+  background: linear-gradient(to bottom right, #fff7ed, #fffbeb, #fefce8);
+  color: #111827;
+}
+
+p, h1, h2 {
+  margin: 0;
+}
+
+.page-width {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
